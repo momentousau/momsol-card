@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Mathews;Rupa;;;
+FN:Rupa Mathews
+ORG:Momentous Solutions;
+TITLE:Mortgage Consultant
+TEL;TYPE=CELL,VOICE:+61 422 336 100
+EMAIL;TYPE=INTERNET,WORK:rupa@momsol.com.au
+URL;TYPE=WORK:https://momsol.com.au
+ADR;TYPE=WORK:;;Sydney;;;Australia
+NOTE:Personalised Mortgage Services
+END:VCARD
